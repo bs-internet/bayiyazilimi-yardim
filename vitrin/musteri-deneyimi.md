@@ -161,7 +161,8 @@ Misafire bu adımda iki seçenek daha görünür (üyelik açıksa):
   formunda olmayan üyelik sözleşmelerinin (ör. **Üyelik Sözleşmesi**) onay kutuları çıkar. Sipariş
   verilince üyelik de açılır: ad soyad fatura bilgilerinden alınır, sipariş ve adresler yeni hesaba
   yazılır, müşteri oturum açmış olur ve e-postasına doğrulama bağlantısı gider. Üyelik, kayıt
-  formundaki gibi **Kısıtlı** durumda açılır. Sipariş verilemezse üyelik de açılmaz. E-posta zaten
+  formundaki gibi **Kısıtlı** durumda açılır ve müşteri e-postasını doğrulayınca kendiliğinden
+  **Aktif** olur (bkz. [Hesap durumları](/musteriler/#durumlar)). Sipariş verilemezse üyelik de açılmaz. E-posta zaten
   kayıtlıysa "Bu e-posta adresiyle üyeliğiniz var; giriş yaparak devam edin." uyarısı çıkar.
 
 ### 2. Teslimat Adresi

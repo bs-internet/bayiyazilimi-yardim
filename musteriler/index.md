@@ -112,7 +112,13 @@ yoktur.
 | **Pasif** | Yapamaz | Girişte "Hesabınız pasif durumda. Lütfen yönetici ile iletişime geçin." uyarısı alır. |
 | **Kısıtlı** | Yapabilir | Yalnız görüntüler. Sipariş verme, form gönderme gibi hiçbir yazma işlemi yapamaz ("Hesabınız kısıtlı modda. Yazma işlemi yapamazsınız."). Yalnız bayi eklenirken seçilebilir. |
 
-Durum, müşteri detayındaki **Durum değiştir** ile Aktif ↔ Pasif arasında değiştirilir.
+Kendi kaydolan üye (kayıt formu ya da ödeme formundaki "üye olmak istiyorum") **Kısıtlı**
+başlar. Vitrin kuruluysa ve hesabı **Müşteri** türündeyse e-postasını doğrulayınca kendiliğinden
+**Aktif** olur; etkinlik kaydına "e-postasını doğruladı; müşteri hesabı kendiliğinden aktif oldu"
+yazılır. **Bayi** hesabı kısıtlı kalır, yönetici onaylar.
+
+Durum, müşteri detayındaki **Durum değiştir** ile değiştirilir: Kısıtlı ya da Pasif üye Aktif
+yapılır, Aktif üye Pasif yapılır.
 
 ## Müşteri detayı {#detay}
 
