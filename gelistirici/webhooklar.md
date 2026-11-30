@@ -35,7 +35,7 @@ gösterimin aynısıdır (bkz. [REST API](/gelistirici/rest-api)).
 ```http
 POST /bayi-webhook HTTP/1.1
 Content-Type: application/json
-User-Agent: BayiYazilimi-Webhook/1.1.0
+User-Agent: BayiYazilimi-Webhook/1.1.10
 X-Bayi-Event: order.created
 X-Bayi-Delivery: 9d6c2a4e-…
 X-Bayi-Signature: t=1731571800,v1=5f2b…
