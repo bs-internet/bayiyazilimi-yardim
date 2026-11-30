@@ -241,7 +241,7 @@ export default defineConfig({
 
         footer: {
             message: 'Bayi Yazılımı açık kaynaklıdır (AGPLv3 ve ek koşullar).',
-            copyright: '© 2026 Bülent Sakarya',
+            copyright: '© 2026 BS İnternet Hizmetleri',
         },
 
         outline: { level: [2, 3], label: 'Bu sayfada' },
