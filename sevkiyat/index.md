@@ -75,3 +75,18 @@ Durum değişiklikleri sipariş geçmişine yazılır ve bayiye normal sipariş 
 
 **Sevkiyat › Sevkiyat Raporu**: seçilen tarih aralığında personel bazında tamamlanan sevkiyat sayısı,
 teslim edilen, kısmi ve teslim edilemeyen teslimatlar ve başarı oranı.
+
+## API ve MCP {#api-ve-mcp}
+
+Sevkiyat 1.1.0 ile sevkiyatlar [REST API](/gelistirici/rest-api#eklenti-uc-noktalari) ve
+[MCP sunucusu](/gelistirici/mcp#eklenti-araclari) üzerinden de yönetilir. Eklenti iki API yetkisi
+ekler (**Ayarlar › API Anahtarları**):
+
+| Yetki | Ne sağlar |
+|---|---|
+| `shipments:read` | Sevkiyat listesi ve detayı (duraklar, sonuçlar), araçlar, dağıtım personeli |
+| `shipments:write` | "Hazırlanıyor" siparişlerden sevkiyat oluşturma, yola çıkarma, iptal |
+
+API panelle aynı kuralları uygular: uygun olmayan sipariş varsa sevkiyat açılmaz, yalnız planlanmış
+sevkiyat yola çıkar ya da iptal edilir. Araç ve personel tanımları ile teslimat sırası değişikliği
+panelde kalır. Anahtarın sahibi panelde aynı işi yapamıyorsa API o isteği reddeder.

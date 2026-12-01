@@ -104,6 +104,22 @@ sayfasına yönlendirilir, yeni kayıt kapanır, veriler korunur. Geçici kapatm
 Panelde ürün listesindeki **Sitede gör** işlemi (aktif "Vitrin" ürünlerinde) ve **İçerik ›
 Sayfalar** listesindeki **Görüntüle** bağlantısı bu adresleri yeni sekmede açar.
 
+## API ve MCP {#api-ve-mcp}
+
+Vitrin 1.3.0 ile vitrin içeriği [REST API](/gelistirici/rest-api#eklenti-uc-noktalari) ve
+[MCP sunucusu](/gelistirici/mcp#eklenti-araclari) üzerinden de okunur. Eklenti üç API yetkisi ekler
+(**Ayarlar › API Anahtarları**):
+
+| Yetki | Ne sağlar |
+|---|---|
+| `storefront:read` | İçerik sayfaları, üst menü ve kategori menüsü, ana sayfa bölümleri |
+| `storefront:write` | İçerik sayfası ekleme (varsayılan taslak) ve güncelleme. Silme panelden yapılır |
+| `customers:read` | Vitrinden kayıt olan bireysel müşteriler |
+
+Menüler, ana sayfa bölümleri ve slider API'den yalnız okunur; düzenlemesi panelde kalır. İçerik
+sayfası panel editörüyle aynı kurallardan geçer. Anahtarın sahibi panelde aynı işi yapamıyorsa API o
+isteği reddeder.
+
 ## Eklenti kapatılırsa
 
 Vitrin **Ayarlar › Eklentiler** ekranından kapatılabilir. Kapatınca sistem yeniden

@@ -36,7 +36,8 @@ Sayfanın üstünde, sağda şunlar bulunur:
 - **Mağazayı aç** (mağaza simgesi): online mağazamız varsa görünür. Mağazayı yeni sekmede açar.
 - **Bildirimler** (zil simgesi): bildirim listenizi açar.
 - **Adınız**: kullanıcı menüsünü açar:
-  - **Hesabım**: firma ve fatura bilgileriniz.
+  - **Hesabım**: firma ve fatura bilgileriniz. Firmamız açtıysa bölüm menüsünde
+    [Yapay Zekâ Asistanı](/bayi-paneli/yapay-zeka-asistani) da bulunur.
   - **Adreslerim**: teslimat ve fatura adresleriniz.
   - **Bilgilerim**: adınız, e-postanız, şifreniz, iki aşamalı doğrulama, oturumlar ve
     tercihler.

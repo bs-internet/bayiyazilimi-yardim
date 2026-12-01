@@ -40,6 +40,26 @@ yazma" yetkili bir anahtar oluşturursa, o anahtar cari hareket yazabilir. Bu y�
 erişeceğini dikkatle seçin (bkz. [Yetki](#yetki)).
 :::
 
+## Bayi asistanı (MCP) {#bayi-asistani}
+
+Ekranın üstündeki **Bayi asistanı (MCP)** anahtarı, bayilerinizin kendi yapay zekâ asistanlarını
+(Claude, ChatGPT gibi) bayi hesaplarına bağlamasına izin verir. **Varsayılan olarak kapalıdır.**
+
+- **Açıkken** bayi panelinde **Hesabım › Yapay Zekâ Asistanı** ekranı görünür; bayi buradan kendi
+  anahtarını oluşturur (en çok 1 yıl geçerli) ve iptal eder. Bayi anahtarları bu ekrandaki listede
+  görünmez; her bayi yalnız kendi anahtarlarını görür.
+- Asistan **yalnız bayinin kendi hesabını** görür: ona özel fiyatlar ve stoklar, siparişleri, cari
+  bakiyesi ve ekstresi. Başka bayinin verisine ya da yönetici işlemlerine erişemez.
+- Asistan **sipariş vermez**. Bayinin istediği ürünlerle **kayıtlı sepet** hazırlar; bayi siparişi
+  panelde [Kayıtlı Sepetler](/bayi-paneli/kayitli-sepetler)'den kendisi tamamlar.
+- **Kapatınca** bayi anahtarları hemen çalışmaz olur ve Yapay Zekâ Asistanı ekranı menüden kalkar.
+  Anahtarlar silinmez; yeniden açtığınızda süresi dolmamış anahtarlar tekrar çalışır.
+
+Anahtarı açıp kapatmak [Etkinlik kayıtları](/yonetim/etkinlik-kayitlari)'na düşer ("…bayi API ve
+asistan erişimini açtı / kapattı."). Bayilere anlatmak için: [Yapay Zekâ
+Asistanı](/bayi-paneli/yapay-zeka-asistani). Teknik ayrıntı: [MCP sunucusu › Bayi
+asistanı](/gelistirici/mcp#bayi-asistani).
+
 ## Anahtar oluşturmak {#olusturmak}
 
 Sayfanın altındaki **Yeni anahtar oluştur** bölümünü doldurun:
@@ -65,7 +85,10 @@ Sayfanın altındaki **Yeni anahtar oluştur** bölümünü doldurun:
 | **Cari hareket yazma (tahsilat, dekont)** | Cari hesaba tahsilat, borç dekontu ya da alacak dekontu işleme |
 | **Webhook adreslerini yönetme** | Webhook ekleme, açma / kapatma, silme (bkz. [Webhook'lar](/gelistirici/webhooklar)) |
 
-Kurulu eklentiler bu listeye kendi yetkilerini ekleyebilir.
+Kurulu eklentiler bu listeye kendi yetkilerini ekler: **Sevkiyat** (sevkiyat okuma; oluşturma, yola
+çıkarma, iptal), **Plasiyer** (plasiyer, ziyaret ve tahsilat okuma; tahsilat onaylama / reddetme),
+**Vitrin** (vitrin içeriği okuma; içerik sayfası ekleme / güncelleme; vitrin müşterilerini okuma).
+Eklenti yetkili bir anahtar, sahibinin panelde aynı işi yapma izni yoksa o işi yapamaz.
 
 Aynı anahtar yapay zekâ asistanlarının bağlandığı **MCP sunucusunda** da kullanılır; ekranın üstünde
 "MCP adresi" yazar (bkz. [MCP sunucusu](/gelistirici/mcp)). Asistana ayrı ve yalnız gereken yetkileri
@@ -143,6 +166,7 @@ Ekran, [Görevler ve yetkiler](/yonetim/roller-yetkiler) ekranındaki izinlerle 
 | `panel.settings.api-tokens.index` | Ekranı ve tüm anahtarların listesini görme |
 | `panel.settings.api-tokens.store` | Yeni anahtar oluşturma |
 | `panel.settings.api-tokens.destroy` | Anahtar iptal etme (başka yöneticilerinkiler dahil) |
+| `panel.settings.api-tokens.dealer-access` | **Bayi asistanı (MCP)** anahtarını açıp kapatma |
 
 Yeni kurulumlarda bu izinler **Admin** görevinde hazır gelir; Süper Admin her zaman erişir. Daha
 eski bir sürümden güncellenen sistemde izinler listede yoksa [Rotalardan

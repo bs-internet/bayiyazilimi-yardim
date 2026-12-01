@@ -141,6 +141,7 @@ export default defineConfig({
                     { text: "İadelerim", link: "/bayi-paneli/iadelerim" },
                     { text: "Sözleşmeler", link: "/bayi-paneli/sozlesmeler" },
                     { text: "Pazaryeri mağazam", link: "/bayi-paneli/pazaryeri-magazam" },
+                    { text: "Yapay Zekâ Asistanı", link: "/bayi-paneli/yapay-zeka-asistani" },
                     { text: "Sık sorulan sorular", link: "/bayi-paneli/sss" },
                 ],
             },

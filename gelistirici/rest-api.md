@@ -667,6 +667,35 @@ Ayrıntılı alanlar ve örnekler [api.bayiyazilimi.com](https://api.bayiyazilim
 - **Webhook'lar:** `/webhooks` ile adres ekleme, açma / kapatma, deneme gönderimi ve son gönderimler
   (bkz. [Webhook'lar](/gelistirici/webhooklar)).
 
+## Bayi API'si (`/me`) {#bayi-api}
+
+1.1.14 ile bayinin **kendi anahtarıyla** çalışan uç noktalar geldi. Bayi anahtarı bayi panelinde
+**Hesabım › Yapay Zekâ Asistanı** ekranından açılır (panelde **Ayarlar › API Anahtarları › Bayi
+asistanı (MCP)** açıkken), en çok 1 yıl geçerlidir ve yalnız bu uç noktalara girer. Her sorgu bayinin
+hesabıyla sınırlıdır.
+
+| Uç nokta | Yetki | Ne döner / ne yapar |
+|---|---|---|
+| `GET /me` | `dealer:read` | Hesap özeti: bakiye, çalışma şekli, kredi bilgisi |
+| `GET /me/products?q=&category=` | `dealer:read` | Ürünler, bayinin kendi (iskontolu) fiyatı ve stokla |
+| `GET /me/orders`, `GET /me/orders/{number}` | `dealer:read` | Bayinin siparişleri |
+| `GET /me/transactions?from=&to=` | `dealer:read` | Cari ekstre ve vadeler |
+| `POST /me/carts` | `dealer:cart` | Kayıtlı sepet hazırlar; **sipariş vermez** |
+
+Bayi API'si sipariş açmaz: bayi hazırlanan sepeti panelde **Kayıtlı Sepetler**'den yükleyip siparişi
+kendisi tamamlar. Bayi asistanı için bkz. [MCP sunucusu › Bayi asistanı](/gelistirici/mcp#bayi-asistani).
+
+## Eklenti uç noktaları {#eklenti-uc-noktalari}
+
+Kurulu ve etkin eklentiler `/api/v1` altına kendi uç noktalarını ve yetkilerini ekler. Eklenti uç
+noktası, anahtarın yetkisine ek olarak sahibinin panelde aynı işi yapma iznini denetler.
+
+| Eklenti | Uç noktalar | Yetkiler |
+|---|---|---|
+| Sevkiyat 1.1.0+ | `/shipments` (liste, oluştur), `/shipments/{number}` (+ `/start`, `/cancel`), `/vehicles`, `/drivers` | `shipments:read`, `shipments:write` |
+| Plasiyer 1.1.0+ | `/reps`, `/reps/{id}`, `/rep-performance`, `/rep-visits`, `/rep-collections` (+ `/{id}`, `/{id}/approve`, `/{id}/reject`) | `reps:read`, `rep-collections:approve` |
+| Vitrin 1.3.0+ | `/storefront/pages` (liste, ekle, oku, güncelle), `/storefront/menus/{menu}` (`main` ya da `category`), `/storefront/home-sections`, `/storefront/customers` (+ `/{id}`) | `storefront:read`, `storefront:write`, `customers:read` |
+
 ## Örnek: ERP eşitlemesi {#erp-tarifi}
 
 Tipik bir ERP / muhasebe entegrasyonu birkaç dakikada bir şu döngüyü çalıştırır (anahtar

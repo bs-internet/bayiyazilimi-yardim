@@ -77,3 +77,19 @@ girdiği siparişler ile bayinin kendi verdiği siparişler birlikte sayılır.
 Kurulum iki görev ekler: **Plasiyer Yöneticisi** (eklentinin tüm panel yetkileri) ve **Plasiyer**
 (panel yetkisi yok. Plasiyer ekranı için yeterlidir). Ayrıntı:
 [Görevler ve yetkiler](/yonetim/roller-yetkiler).
+
+## API ve MCP {#api-ve-mcp}
+
+Plasiyer 1.1.0 ile plasiyer verileri [REST API](/gelistirici/rest-api#eklenti-uc-noktalari) ve
+[MCP sunucusu](/gelistirici/mcp#eklenti-araclari) üzerinden de okunur; bekleyen tahsilatlar onaylanır ya
+da reddedilir. Eklenti iki API yetkisi ekler (**Ayarlar › API Anahtarları**):
+
+| Yetki | Ne sağlar |
+|---|---|
+| `reps:read` | Plasiyerler ve atanmış bayileri, ziyaretler, tahsilatlar, aylık hedef / prim durumu |
+| `rep-collections:approve` | Bekleyen tahsilatı onaylama (cariye işler) ya da nedeniyle reddetme |
+
+Anahtarın sahibi panelde aynı işi yapamıyorsa (ör. **Plasiyer Raporu** izni yoksa hedef durumu)
+API o isteği reddeder. Yapay zekâ asistanına "bu ay hedefin gerisinde kalan plasiyerler kim?" ya da
+"onay bekleyen tahsilatları listele" diye sorabilirsiniz. Onaylama ve reddetme gerçek kayıttır;
+asistan bu araçları size sormadan çağırmamalıdır.
