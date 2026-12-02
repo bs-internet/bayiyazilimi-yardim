@@ -19,7 +19,9 @@ doğrulamak için saklayın. Adres herkese açık bir https adresi olmalıdır.
 |---|---|---|
 | `order.created` | Sipariş açıldı (panel, bayi paneli, vitrin, API, pazaryeri) | Sipariş |
 | `order.status_changed` | Sipariş durumu değişti | `previous_status` ve sipariş |
+| `order.updated` | Siparişin ürünleri düzenlendi (panel ya da API) | Sipariş |
 | `order.paid` | Siparişin ödemesi alındı | Sipariş |
+| `order.payment_status_changed` | Ödeme durumu "ödendi" dışında bir duruma geçti (başarısız, iptal, iade …) | Sipariş |
 | `order.invoiced` | Siparişe fatura bilgisi işlendi | Sipariş |
 | `account.transaction_recorded` | Cari hareket kaydedildi | Hesap kodu ve hareket |
 | `product.stock_low` | Ürün kritik stok seviyesine indi | Ürün |

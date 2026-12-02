@@ -26,7 +26,7 @@ aynı hesabı kullanır.
 | **Bayi grubu indirimi** | **Bayiler › Bayi Grupları**: grubun tek indirim oranı | Satış fiyatından yüzde düşülür |
 | **Bayiye özel indirim** | Müşteri detayı › **Bayi ayarları** | Girilirse grubun oranının yerine geçer |
 | **Kampanya** | **Kampanyalar**. Bkz. [Kampanyalar](/musteriler/kampanyalar) | Sepette, koşullar sağlanınca |
-| **Havale indirimi** | **Ayarlar › Tanımlamalar › Banka Hesapları**. Bkz. [Havale](/cari/havale#havale-indirimi) | Ödemede havale / EFT seçilince genel toplamdan |
+| **Havale indirimi** | **Ayarlar › Satış ve Ödeme › Banka Hesapları**. Bkz. [Havale](/cari/havale#havale-indirimi) | Ödemede havale / EFT seçilince genel toplamdan |
 
 ### Ürün indirimi mi, bayi indirimi mi? {#oncelik}
 
@@ -105,7 +105,7 @@ sepet tutarına bakar (örnekte 29.750,00 × 1,20 = 35.700,00 TL).
 
 ## Fiyat gösterimi (KDV dahil / hariç) {#gosterim}
 
-**Ayarlar › Tanımlamalar › Satış Ayarları** › **Fiyat gösterimi** bölümünde bayi için bir ayar
+**Ayarlar › Satış ve Ödeme › Satış Ayarları** › **Fiyat gösterimi** bölümünde bayi için bir ayar
 vardır. [Vitrin eklentisi](/vitrin/) kuruluysa ziyaretçi / müşteri için ikinci bir ayar çıkar:
 
 | Alan | Varsayılan | Açıklama |

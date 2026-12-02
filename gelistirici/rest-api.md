@@ -449,7 +449,7 @@ borç ve müşteri bildirimi kuralları aynıdır.
 | `status` | **Zorunlu.** Hedef durum (değerler yukarıdaki listede) |
 | `note` | Sipariş geçmişine düşecek not, en çok 255 |
 | `notify` | `true` ise müşteriye durum e-postası gider (varsayılan `false`) |
-| `carrier` | Kargo firmasının **kodu** (Tanımlamalar › Kargo Firmaları); `null` kaldırır |
+| `carrier` | Kargo firmasının **kodu** (Kargo Yönetimi › Kargo Firmaları); `null` kaldırır |
 | `tracking_number` | Kargo takip numarası; `null` kaldırır |
 
 `carrier` ve `tracking_number` gönderilmezse mevcut değerleri korunur. Aynı durumu göndermek
@@ -666,6 +666,19 @@ Ayrıntılı alanlar ve örnekler [api.bayiyazilimi.com](https://api.bayiyazilim
   `GET /accounts/{code}/transactions?from=&to=`.
 - **Webhook'lar:** `/webhooks` ile adres ekleme, açma / kapatma, deneme gönderimi ve son gönderimler
   (bkz. [Webhook'lar](/gelistirici/webhooklar)).
+
+## 1.2 ile gelen uç noktalar {#uc-noktalar-1-2}
+
+Üçü de anahtar yeteneğine ek olarak anahtar sahibinin panel yetkisini ister (yetki yoksa `403`).
+
+| Uç nokta | Yetenek | Panel yetkisi | Ne yapar |
+|---|---|---|---|
+| `PUT /orders/{number}/lines` | `orders:write` | Sipariş düzenleme | Siparişin ürünlerini değiştirir (panelde [Siparişi düzenle](/satis/siparis-detayi#siparisi-duzenle) ile aynı kurallar). Gövde: `lines` (`sku`, `quantity`, isteğe bağlı `unit_price`, `tax_rate`), isteğe bağlı `shipping_total`, `note`, `notify` (bayiye e-posta). `order.updated` webhook'u gider. |
+| `POST /orders/{number}/payment-link` | `orders:write` | Ödeme bağlantısı | Bayiye kartla ödeme bağlantısını e-postalar; yanıtta `email`, `amount`, `currency`. Dakikada en çok 10 istek. |
+| `POST /orders/{number}/collections` | `ledger:write` | Tahsilat | Siparişe bağlı cari tahsilatı yazar. `type`: `cash`, `bank_transfer`, `pos`, `offset`; `amount` verilmezse siparişin açık tutarı; isteğe bağlı `date`, `description`. Yalnız bayi siparişinde. |
+
+Sipariş ve hesap gösteriminde kargo: siparişte `totals.shipping_payer` (`buyer`, `seller`, `receiver`), hesapta
+`shipping_payer` ve `free_shipping_threshold` (yazılabilir).
 
 ## Bayi API'si (`/me`) {#bayi-api}
 

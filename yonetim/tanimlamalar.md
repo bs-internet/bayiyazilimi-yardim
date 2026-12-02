@@ -7,8 +7,8 @@ para birimleri, vergi oranları, birimler, sözleşmeler ve satış / stok / car
 ## Genel Bakış
 
 Her tanım ekranı bir kart olarak listelenir. Kartta kısa bir özet yazar (ör. "2 dil · varsayılan
-Türkçe", "1 ülke · 81 il", "10 birim"). Dikkat isteyen durumlar uyarı rengiyle gösterilir (ör.
-havale açık ama aktif banka hesabı yoksa). Kartlar kullanıcının yetkisine göre gösterilir.
+Türkçe", "1 ülke · 81 il", "10 birim").
+Kartlar kullanıcının yetkisine göre gösterilir.
 
 İç menüdeki ekranlar:
 
@@ -17,15 +17,15 @@ havale açık ama aktif banka hesabı yoksa). Kartlar kullanıcının yetkisine 
 | **Diller** | Arayüz dilleri ve varsayılan dil | [Bu sayfa](#diller) |
 | **Bölgeler** | Ülke, il ve ilçe listeleri | [Bu sayfa](#bolgeler) |
 | **Para Birimleri** | Para birimleri, kurlar, TCMB ayarları | [Para birimleri](/yonetim/para-birimleri) |
-| **Vergi Oranları** | Ürünlerde seçilen KDV oranları | [Bu sayfa](#vergi-oranlari) |
 | **Birimler** | Ürün birimleri (Adet, Kutu, Litre …) | [Bu sayfa](#birimler) |
 | **Tedarikçiler** | Mal kabulde seçilen tedarikçiler | [Stok](/stok/) |
-| **Kargo Firmaları** | Kargo firmaları ve desi fiyat tabloları | [Kargo](/satis/kargo) |
-| **Kargo Ayarları** | Sabit kargo ücreti, ücretsiz kargo eşiği, varsayılan desi | [Kargo](/satis/kargo) |
-| **Satış Ayarları** | Fiyat gösterimi (KDV dahil / hariç), teklif geçerlilik ve iade süreleri, bildirim e-postası. Kartta bayi fiyat gösterimi özetlenir ("Bayi fiyatları KDV hariç" / "dahil") | [Satış ayarları](/satis/satis-ayarlari) |
 | **Sözleşmeler** | Ödeme / üyelik formunda onaylatılan ve bayi panelinde okunan metinler | [Bu sayfa](#sozlesmeler) |
-| **Banka Hesapları** | Havale / EFT hesapları ve ödeme seçeneği | [Havale ve ödeme bildirimi](/cari/havale) |
-| **Cari Ayarları** | Ödeme yöntemlerinin en düşük tutarı, vade uyarısı, çek / senet | [Cari hesap](/cari/) |
+
+Satış Ayarları, Cari Ayarları, Banka Hesapları ve Vergi Oranları **Ayarlar › Satış ve Ödeme**
+bölümündedir (bkz. [Satış ayarları](/satis/satis-ayarlari)); kargo firmaları ve kargo kuralları
+**Ayarlar › Kargo Yönetimi** bölümündedir (bkz. [Kargo](/satis/kargo)). Vergi Oranları ekranı
+aşağıda anlatılır. Ödeme ve muhasebe eklentilerinin (PayTR, iyzico, Paraşüt, BizimHesap …) ayar
+ekranları Tanımlamalar iç menüsüne eklenir.
 
 ## Ortak kurallar {#ortak-kurallar}
 
@@ -137,7 +137,7 @@ eski adreslerdeki kayıtlar bozulmaz.
 
 ## Vergi Oranları {#vergi-oranlari}
 
-**Ayarlar › Tanımlamalar › Vergi Oranları**: ürünlerde seçilen KDV oranları. Kurulumla
+**Ayarlar › Satış ve Ödeme › Vergi Oranları**: ürünlerde seçilen KDV oranları. Kurulumla
 **KDV %20** (varsayılan), **KDV %10** ve **KDV %0** gelir.
 
 | Alan | Açıklama |
@@ -151,7 +151,7 @@ fiyatlarını kendiliğinden değiştirmez. Geçmiş siparişler oluştukları a
 
 ### Nasıl yapılır? Yeni bir KDV oranı eklemek
 
-1. **Ayarlar › Tanımlamalar › Vergi Oranları**'nı açın, **Yeni**'ye basın.
+1. **Ayarlar › Satış ve Ödeme › Vergi Oranları**'nı açın, **Yeni**'ye basın.
 2. **Ad** (ör. "KDV %1") ve **Oran** (`1`) girin, **Kaydet**'e basın.
 3. Kayıt pasif oluşur. Listede **Aktif** anahtarını açın. Artık ürün formunda seçilebilir.
 

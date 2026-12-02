@@ -178,6 +178,7 @@ güncellendi."). İşlem kimin yaptığıyla birlikte [Etkinlik kayıtlarına](/
 yazılır.
 
 Uyarı yalnız Super Admin'e görünür. Dosyalar yüklendikten sonra birkaç dakika içinde çıkar.
+Güncellemeyi yalnız Super Admin tamamlar (güncelleme yetkisi başka bir göreve verilse de); aynı anda tek güncelleme çalışır.
 
 ### Komutları tek tek çalıştırmak (alternatif) {#elle}
 

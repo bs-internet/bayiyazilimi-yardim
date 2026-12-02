@@ -11,8 +11,8 @@ eklenir, her bayinin devreden bakiyesi **açılış bakiyesi** olarak girilir.
 |---|---|---|
 | 1 | Kurulum ve ilk ayarlar | [Kurulum](/baslangic/kurulum), [İlk ayarlar](/baslangic/ilk-ayarlar) |
 | 2 | Para birimleri ve kurlar | **Ayarlar › Tanımlamalar › Para Birimleri**: [Para birimleri](/yonetim/para-birimleri) |
-| 3 | Banka hesapları, havale ayarı | **Ayarlar › Tanımlamalar › Banka Hesapları**: [Havale](/cari/havale#banka-hesaplari) |
-| 4 | Cari ayarları (çek / senet kullanılacaksa açın) | **Ayarlar › Tanımlamalar › Cari Ayarları**: [Cari Ayarları](/cari/#cari-ayarlari) |
+| 3 | Banka hesapları, havale ayarı | **Ayarlar › Satış ve Ödeme › Banka Hesapları**: [Havale](/cari/havale#banka-hesaplari) |
+| 4 | Cari ayarları (çek / senet kullanılacaksa açın) | **Ayarlar › Satış ve Ödeme › Cari Ayarları**: [Cari Ayarları](/cari/#cari-ayarlari) |
 | 5 | Ürünler, kategoriler, markalar | **Katalog › İçe / Dışa Aktar**: [Excel ile ürün aktarma](/satis/excel) |
 | 6 | Açılış stokları | Excel'deki depo stok sütunları ya da [Sayım](/stok/sayim) / [Mal kabul](/stok/mal-kabul) |
 | 7 | Bayi grupları | **Bayiler › Bayi Grupları**: [Bayi grupları](/musteriler/#bayi-gruplari) |

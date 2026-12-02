@@ -5,7 +5,7 @@ takip edilir.
 
 ## Açma {#acma}
 
-Çek / senet portföyü **varsayılan olarak kapalıdır**. Kullanacaksanız **Ayarlar › Tanımlamalar ›
+Çek / senet portföyü **varsayılan olarak kapalıdır**. Kullanacaksanız **Ayarlar › Satış ve Ödeme ›
 Cari Ayarları** › **Çek / senet** bölümünde:
 
 | Alan | Varsayılan | Açıklama |
@@ -42,7 +42,7 @@ Cari Ayarları** › **Çek / senet** bölümünde:
 |---|---|
 | **Portföyde** | Tahsile verildi, Ciro edildi, Tahsil edildi, İade edildi, Karşılıksız |
 | **Tahsile verildi** | Tahsil edildi, Karşılıksız, Portföyde (geri) |
-| **Ciro edildi** | Karşılıksız |
+| **Ciro edildi** | Tahsil edildi (vadesinde sorunsuz ödendi), Karşılıksız |
 | **Tahsil edildi** |: (son durum) |
 | **Karşılıksız** |: (son durum) |
 | **İade edildi** |: (son durum) |

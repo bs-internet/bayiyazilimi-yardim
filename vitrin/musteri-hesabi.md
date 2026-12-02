@@ -133,7 +133,7 @@ süresi yazar ve **İade talebi oluştur** ile iade süresi içindeki siparişle
 
 **Hangi siparişler iade edilebilir?** Durumu **Kargoya Verildi** ya da **Tamamlandı** olan ve
 kargoya verilişinden bu yana **iade talebi süresi** dolmamış siparişler. Süre
-**Ayarlar › Tanımlamalar › Satış Ayarları › İade talebi süresi (gün)** ile belirlenir; 0 iadeyi
+**Ayarlar › Satış ve Ödeme › Satış Ayarları › İade talebi süresi (gün)** ile belirlenir; 0 iadeyi
 kapatır. Daha önce açılmış talepteki adetler düşülür.
 
 ### İade talebi formu {#iade-formu}

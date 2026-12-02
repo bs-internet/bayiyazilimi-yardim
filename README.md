@@ -30,7 +30,7 @@ Menü `.vitepress/config.mts` dosyasındadır. Yeni sayfa eklerken oraya da ekle
 
 ## Yazım kuralları
 
-- Ekran adlarını paneldeki gibi yazın ve yolu `›` ile verin: **Ayarlar › Tanımlamalar › Kargo Ayarları**.
+- Ekran adlarını paneldeki gibi yazın ve yolu `›` ile verin: **Ayarlar › Kargo Yönetimi › Kargo Ayarları**.
 - Kullanıcı sayfalarında kod, tablo adı ya da teknik terim kullanmayın. Bunlar `gelistirici/`
   bölümüne.
 - Başlıklarda bağlantı verilecekse `{#kisa-ad}` ile açık bağlantı adı tanımlayın.

@@ -106,7 +106,7 @@ Sırayla kontrol edin:
 4. **Yapılandırma önbelleği** temizlendi mi? `.env` değişikliğinden sonra **Ön Bellek Yönetimi ›
    Yapılandırma Önbelleği**'ni temizleyin (VPS'te ayrıca `php artisan queue:restart`).
 5. **Yönetici bildirimleri** gelmiyor ama müşteri e-postaları gidiyorsa: **Ayarlar ›
-   Tanımlamalar › Satış Ayarları › Bildirimler › Bildirim e-postası** alanı boştur. Bkz.
+   Satış ve Ödeme › Satış Ayarları › Bildirimler › Bildirim e-postası** alanı boştur. Bkz.
    [E-posta ve bildirimler](/yonetim/e-posta-bildirimleri).
 6. E-postalar gidiyor ama **spam'e düşüyorsa**: `MAIL_FROM_ADDRESS` SMTP hesabıyla aynı alan
    adında olmalı. Alan adınız için SPF / DKIM kayıtlarını e-posta sağlayıcınızın tarifine göre

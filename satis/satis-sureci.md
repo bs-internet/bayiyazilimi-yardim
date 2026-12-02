@@ -116,5 +116,5 @@ stok ve cari etkisi için bkz. [Durum geçişleri](/satis/siparisler#durum-gecis
 | Panelde durum değişti | Durum e-postası (kargoda takip no ile) | — |
 | Teklif / iade adımları | Bkz. [Teklifler](/satis/teklifler#e-postalar), [İadeler](/satis/iadeler#e-postalar) | |
 
-Bildirim adresi **Ayarlar › Tanımlamalar › Satış Ayarları › Bildirimler**'deki **Bildirim
+Bildirim adresi **Ayarlar › Satış ve Ödeme › Satış Ayarları › Bildirimler**'deki **Bildirim
 e-postası** alanıdır. Boşsa size e-posta gitmez. Bkz. [Satış ayarları](/satis/satis-ayarlari#bildirimler).

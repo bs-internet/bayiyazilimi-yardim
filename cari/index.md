@@ -254,14 +254,16 @@ birimi), Hesap, Kod, beş dilim ve Toplam sütunları, en altta Toplam satırı.
 
 ## Cari Ayarları {#cari-ayarlari}
 
-**Ayarlar › Tanımlamalar › Cari Ayarları**. Peşin / vadeli çalışma, limit ve vade burada değil,
-[bayi gruplarında](/musteriler/#bayi-gruplari) ayarlanır.
+**Ayarlar › Satış ve Ödeme › Cari Ayarları**. Peşin / vadeli çalışma, kredi limiti ve vade günü
+burada değil, [bayi gruplarında](/musteriler/#bayi-gruplari) ayarlanır (bayi bazında
+değiştirilebilir). Ödeme yöntemlerinin en düşük tutarı da burada değil,
+[Satış Ayarları](/satis/satis-ayarlari#en-dusuk-tutar)'ndadır.
 
 | Alan | Varsayılan | Açıklama |
 |---|---|---|
-| Ödeme yöntemleri: her yöntem için en düşük tutar | Sınır yok | Yöntemin ödeme ekranında sunulduğu en düşük sipariş tutarı (ana para biriminde, KDV dahil). Boş = sınır yok. Ör. Havale / EFT için 500 girilirse 500 TL altındaki siparişte havale seçeneği çıkmaz. Yalnız siparişte geçerlidir. |
 | Vade hatırlatma e-postaları | Hepsi kapalı | Vadesi yaklaşan ve geçen borç için bayiye ve yöneticiye giden e-postalar; her biri ayrı açılır. Bkz. [Vade hatırlatmaları](/cari/vadeli-calisma#hatirlatma). |
 | Vadesi geçen borç hatırlatma aralığı (gün) | 7 | Yalnız "Vadesi geçen borç: bayi" açıkken. Borç ödenene kadar bu kadar günde bir yeniden hatırlatılır. 0: yalnız bir kez. |
+| Ödenmemiş ödeme bağlantısı hatırlatması (gün) | 3 | Bayiye gönderilen kartla ödeme bağlantısı bu kadar gün içinde ödenmezse sipariş, ödeme bağlantısı yetkisi olan yöneticilere her sabah tek bir özet e-postasıyla hatırlatılır; 30 gün sonra listeden düşer. 0: kapalı. Bkz. [Kartla ödeme bağlantısı](/satis/siparis-detayi#odeme-baglantisi). |
 | Bayiye kredi limitini göster | Açık | Açıkken limiti tanımlı bayi Cari Hesabım ekranında limitini, riskini ve kullanılabilir limitini görür. Limiti tanımlı olmayan bayiye hiç gösterilmez. Yönetici her durumda müşteri detayında görür. |
 | Vade uyarı süresi (gün) | 7 | Zorunlu, 0-365. Vadesine bu kadar gün kalan borçlar bayinin Cari Hesabım ekranında ve müşteri detayında "vadesi yaklaşan" olarak gösterilir. |
 | Çek / senet portföyünü kullan | Kapalı | Açıkken tahsilatta çek ve senet seçilebilir, **Ödemeler** menüsünde **Çek / Senet** görünür. Kapalıyken hiçbir ekranda yer almaz. Kayıtlı çek / senetler silinmez. |

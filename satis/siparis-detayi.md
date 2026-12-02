@@ -10,7 +10,9 @@ siparişin detay ekranı açılır. Durumların anlamı ve stok / cari etkileri 
   **Stok düşüldü** rozetleri.
 - Altında sipariş tarihi, toplam ürün adedi, genel toplam, ödeme yöntemi ve vadeli siparişte
   **Vade** tarihi.
-- Sağda iki düğme: **Ödeme** ve **Durumu değiştir**.
+- Sağda **Ödeme** ve **Durumu değiştir** düğmeleri. Bayi siparişinde (yetkinize göre) ayrıca
+  **Düzenle**, **Tahsilat ekle** ve **Ödeme bağlantısı**: bkz. [Siparişi düzenlemek](#siparisi-duzenle),
+  [Siparişe tahsilat eklemek](#tahsilat) ve [Kartla ödeme bağlantısı](#odeme-baglantisi).
 
 Sipariş **Onay Bekliyor** durumundaysa başlığın altında **Vadeli sipariş onay bekliyor** uyarısı
 çıkar (bkz. [Vadeli sipariş onayı](#onay)).
@@ -36,7 +38,7 @@ Alttaki toplam bölümü:
 | **Kampanya indirimi** | Uygulanan kampanya indirimi |
 | **Ara toplam (KDV hariç)** | İndirim düşülmüş KDV hariç toplam |
 | **KDV** | Toplam KDV |
-| **Kargo (firma, desi)** | Kargo ücreti; 0 ise *Ücretsiz* |
+| **Kargo (firma, desi)** | Kargo ücreti; 0 ise *Ücretsiz*, Teslimatta Kargoya kuralındaki siparişte *Alıcı ödemeli* (bkz. [Kargo](/satis/kargo#kim-oder)) |
 | **Ödeme farkı** | Ödeme yöntemine bağlı fark, ör. *Havale indirimi (%2)* |
 | **Genel toplam** | Müşterinin ödediği / borçlandığı tutar |
 
@@ -58,7 +60,8 @@ iadede iade edilen tutar kadar cari kaydı yazılır. Bkz. [Kartla ödeme](/cari
 ### Geçmiş
 
 Siparişin tüm adımları tarih sırasıyla: durum, not, işlemi yapan kullanıcı (sistem işlemlerinde
-*Sistem*) ve müşteriye gösterilen notlarda **Müşteriye bildirildi** etiketi.
+*Sistem*) ve müşteriye gösterilen notlarda **Müşteriye bildirildi** etiketi. Sipariş
+düzenlendiyse değişiklik satır satır yazılır ("Eklendi: …", "Çıkarıldı: …", "Ürün: 2 × 100 → 3 × 90").
 
 ## Sağ sütun
 
@@ -122,6 +125,75 @@ durumu aynı bırakırsanız e-posta gitmez).
 Havaleyle gelen ödemeyi işaretlemenin diğer yolu, müşterinin gönderdiği **havale bildirimini**
 onaylamaktır: bkz. [Havale ve ödeme bildirimi](/cari/havale).
 
+### Siparişi düzenlemek {#siparisi-duzenle}
+
+Telefonda konuşulan bir değişikliği (ürün ekleme / çıkarma, adet, fiyat, kargo ücreti) siparişi
+iptal edip yeniden açmadan işlemek için kullanılır. **Düzenle** düğmesi yalnız şu siparişlerde
+çalışır; çalışmadığında üzerine gelince nedeni yazar:
+
+- Bayi siparişi (misafir ya da mağaza müşterisi siparişi düzenlenmez).
+- Kargoya verilmemiş açık sipariş: *Ödeme Bekleniyor*, *Onay Bekliyor* ya da *Hazırlanıyor*.
+- Ödemesi hiç alınmamış; sonuçlanmamış bir ödemesi ya da incelemede bekleyen havale bildirimi
+  olmayan.
+
+Düzenleme ekranında (**Sipariş #… düzenle**):
+
+1. Ürün ekleyin, çıkarın; adet ve birim fiyatı (KDV hariç) değiştirin. Değişmeyen satırlar olduğu
+   gibi kalır; değiştirdiğiniz üründe kampanya indirimi birim fiyata katılır.
+2. **Kargo, bildirim ve toplam** bölümünde **Kargo ücreti (KDV dahil)**'ni girin. Alıcı ödemeli
+   siparişe ücret yazarsanız ücret toplama girer ve sipariş artık "alıcı ödemeli" görünmez.
+3. İsterseniz **Not** yazın (geçmişe ve e-postaya girer) ve **Bayiye güncel siparişi e-postayla
+   bildir**'i işaretleyin.
+4. **Yeni toplam**'ı kontrol edip kaydedin.
+
+Kaydedince:
+
+- Stok eski içerik geri alınıp yeni içerikle yeniden ayrılır; artan adet için stok denetlenir.
+- Toplamlar ve ödeme yöntemi farkı (ör. havale indirimi) yeni toplama göre yeniden hesaplanır.
+- Cariye yazılmış borç varsa ters kayıtla kapanıp yeni tutarla yeniden yazılır (vadeli siparişte
+  artış kredi kuralından geçer).
+- Değişiklik geçmişe satır satır yazılır. Sipariş tekliften geldiyse "tekliften farklı" notu
+  eklenir.
+- Webhook kullanıyorsanız `order.updated` olayı gönderilir.
+
+### Siparişe tahsilat eklemek {#tahsilat}
+
+**Tahsilat ekle**, siparişin açık tutarı varsa görünür ve cari tahsilat penceresini **bu sipariş
+seçili** olarak açar (tutar siparişin ödenmemiş kısmıyla gelir). Türü (Nakit, Havale / EFT,
+POS (Kart), Mahsup / Virman; çek / senet açıksa Çek, Senet) seçip kaydedin; tahsilat cariye alacak yazılır ve
+önce bu siparişin borcunu kapatır.
+
+Sipariş *Ödeme Bekleniyor* durumundaysa pencerede "Sipariş ödeme bekliyor; tahsilatla birlikte
+onaylanır (Hazırlanıyor) ve cariye borç yazılır." yazar: tahsilatla sipariş onaylanır. *Onay
+Bekliyor* (vadeli) siparişi önce [onaylayın](#onay). Bkz. [Tahsilat ekle](/cari/#tahsilat).
+
+### Kartla ödeme bağlantısı {#odeme-baglantisi}
+
+Panelde kart bilgisi alınmaz. Bayinin kartla ödemesini istiyorsanız **Ödeme bağlantısı** ile ona
+bağlantı gönderin. Düğme, siparişin açık tutarı varsa ve sanal pos (PayTR, iyzico …) bayiye
+sunuluyorsa görünür.
+
+1. **Ödeme bağlantısı** deyin. Pencerede bağlantının hangi adrese ve hangi tutarla gideceği
+   yazar.
+2. **Gönder** deyin. Bayiye e-posta gider; gönderim zamanı siparişe kaydedilir.
+3. Bayi bağlantıdan kendi panelinde siparişi açar, **Kartla öde** ile ödeme sağlayıcısını seçip
+   kart bilgisini bankanın güvenli (3D) sayfasında kendisi girer. Bayi aynı düğmeyi bağlantı
+   gelmeden de sipariş sayfasında görür.
+4. Ödeme alınınca sipariş ödendi olur ve cariye işlenir.
+
+Ayrıntılar:
+
+- Tutar, siparişin cari borcunun kapanmamış kısmıdır (borç yazılmamışsa genel toplam).
+- Bayi ödemeyi yarıda bırakıp yeniden denerse aynı ödeme kullanılır. Başka bir ödeme
+  sağlayıcısıyla denerse önceki deneme kapanır; bayi o eski denemeyi yine de tamamlarsa ödeme
+  kaybolmaz: siparişe uygulanır, sipariş o arada ödendiyse tutar cariye alacak yazılır ve size
+  bildirim gelir.
+- Siparişin kendi yönteminden (ör. havale) farklı yöntemdeki bu ödeme başarısız olursa yalnız
+  ödeme kapanır; sipariş beklemeye devam eder.
+- Bağlantı **Cari Ayarları › Ödenmemiş ödeme bağlantısı hatırlatması** kadar gün (varsayılan 3)
+  içinde ödenmezse, ödeme bağlantısı yetkisi olan yöneticilere her sabah tek bir özet e-postası
+  gider; 30 gün sonra listeden düşer. 0 yazınca kapanır. Bkz. [Cari Ayarları](/cari/#cari-ayarlari).
+
 ### Vadeli sipariş onayı {#onay}
 
 Onay bekleyen siparişte uyarıdaki açıklama: limit aşıldığı ya da vadesi geçmiş borç olduğu için
@@ -154,6 +226,8 @@ yazılır (en çok 5000 karakter). Müşteriye gösterilmez, e-postaya girmez.
 
 ## Yetkiler
 
-Lot değiştirme ve kart iadesi düğmeleri yalnız ilgili yetkisi olan kullanıcılarda görünür;
+Lot değiştirme, kart iadesi, **Düzenle** (`panel.shop.orders.edit`), **Tahsilat ekle**
+(`panel.shop.ledger.collect`) ve **Ödeme bağlantısı** (`panel.shop.orders.payment-link`)
+düğmeleri yalnız ilgili yetkisi olan kullanıcılarda görünür;
 diğer işlemler de rol yetkilerine bağlıdır. Bkz.
 [Kullanıcılar, roller ve yetkiler](/yonetim/roller-yetkiler).

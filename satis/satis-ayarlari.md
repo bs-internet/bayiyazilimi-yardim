@@ -1,8 +1,15 @@
 # Satış Ayarları
 
-**Ayarlar › Tanımlamalar › Satış Ayarları** fiyatların KDV dahil / hariç gösterimini, teklif
-geçerlilik süresini, iade talebi süresini ve yönetici bildirimlerinin gideceği e-posta adresini
-belirler; kart ekranı önizlemesi de buradan açılır. **Kaydet** ile kaydedilir. Değişiklik etkinlik kayıtlarına yazılır.
+**Ayarlar › Satış ve Ödeme › Satış Ayarları** fiyatların KDV dahil / hariç gösterimini, teklif
+geçerlilik süresini, iade talebi süresini, yönetici bildirimlerinin gideceği e-posta adresini ve
+ödeme yöntemlerinin en düşük tutarını belirler; kart ekranı önizlemesi de buradan açılır.
+**Kaydet** ile kaydedilir. Değişiklik etkinlik kayıtlarına yazılır.
+
+**Satış ve Ödeme** bölümünde ayrıca [Cari Ayarları](/cari/#cari-ayarlari),
+[Banka Hesapları](/cari/havale#banka-hesaplari) ve
+[Vergi Oranları](/yonetim/tanimlamalar#vergi-oranlari) bulunur. Bölümün **Genel Bakış** sayfası her
+ekranın kısa durumunu gösterir (ör. "Bayi fiyatları KDV hariç · teklif 15 gün · iade 14 gün";
+havale açık ama aktif banka hesabı yoksa "Aktif hesap yok; havale / EFT gösterilmiyor" uyarısı).
 
 ## Fiyat gösterimi
 
@@ -15,8 +22,7 @@ sayfasında fiyatı nasıl göreceğini seçer.
 | **Ziyaretçi / müşteri** | *KDV dahil* / *KDV hariç (girildiği gibi)* | KDV dahil | Yalnız [Vitrin eklentisi](/vitrin/) kuruluysa görünür. Giriş yapmamış ziyaretçiler ve bayi olmayan müşteriler için |
 
 Bu ayar yalnız fiyatların nasıl gösterileceğini etkiler. Sipariş tutarını değiştirmez (siparişe
-KDV her durumda eklenir). **Tanımlamalar** genel bakış kartında seçiminiz "Bayi fiyatları KDV
-hariç" ya da "Bayi fiyatları KDV dahil" diye özetlenir.
+KDV her durumda eklenir).
 
 ## Teklif ve iade
 
@@ -44,6 +50,25 @@ Bildirim e-postası boşsa yeni sipariş, teklif, iade ve havale bildirimleri si
 Bkz. [E-posta ve bildirimler](/yonetim/e-posta-bildirimleri).
 :::
 
+## Ödeme yöntemleri için en düşük tutar {#en-dusuk-tutar}
+
+Her ödeme yöntemi (Havale / EFT, cari hesaba (vadeli), kurulu kart eklentileri …) için bir alan
+vardır. Sipariş tutarı (KDV dahil, ana para biriminde) burada yazan tutarın **altındaysa** o
+yöntem ödeme ekranında hiç gösterilmez; bayi kalan yöntemlerden birini seçer. Boş bırakılan (ya
+da 0 yazılan) yöntemde sınır yoktur.
+
+| Örnek | Ne olur |
+|---|---|
+| Cari hesaba (vadeli): **5.000** | 5.000 TL'nin altındaki siparişe vade açılmaz; bayi peşin (havale, kart) öder. Kredi limiti dolmamış olsa bile geçerlidir. |
+| Havale / EFT: **500** | Küçük tutarlı havaleleri tek tek takip etmek istemiyorsanız; 500 TL'nin altında bayi kartla ya da vadeli öder. |
+
+- **Kredi limitinden farkı:** kredi limiti bayinin **toplam borcunu üstten** sınırlar; bu ayar
+  **tek bir siparişin tutarını alttan** sınırlar. Biri diğerinin yerine geçmez.
+- Bütün yöntemlere tutar yazarsanız, en küçüğünün altındaki siparişte hiçbir yöntem kalmaz ve
+  sipariş verilemez.
+- Ayar yalnız sipariş ödemesinde geçerlidir; cari borç ödemesini (ör. kartla cari ödeme)
+  etkilemez.
+
 ## Kartla ödeme {#kartla-odeme}
 
 | Alan | Açıklama |
@@ -52,8 +77,8 @@ Bkz. [E-posta ve bildirimler](/yonetim/e-posta-bildirimleri).
 
 ## İlgili ayarlar
 
-- Kargo ücretleri: **Kargo Ayarları** ve **Kargo Firmaları**: bkz. [Kargo](/satis/kargo).
-- Ödeme yöntemlerinin en düşük tutarı, vade uyarısı, çek / senet: **Cari Ayarları**: bkz.
-  [Cari hesap](/cari/).
+- Kargo: **Ayarlar › Kargo Yönetimi**: bkz. [Kargo](/satis/kargo).
+- Vade uyarısı, vade ve ödeme bağlantısı hatırlatmaları, kredi limitinin gösterimi, çek / senet:
+  **Cari Ayarları**: bkz. [Cari hesap](/cari/#cari-ayarlari).
 - Havale / EFT ve havale indirimi: **Banka Hesapları**: bkz. [Havale](/cari/havale).
 - Bayi ve bayi grubu indirimleri: bkz. [Fiyat ve indirimler](/musteriler/fiyat-ve-indirimler).

@@ -79,7 +79,7 @@ firma ünvanı, iletişim bilgileri, vergi bilgileri ve adres.
 Vergi dairesi ya da vergi no boşsa Genel Bakış'ta **"Vergi bilgileri eksik"** uyarısı görünür.
 
 ::: tip Bildirim e-postası burada değil
-Yeni sipariş, teklif, iade ve havale bildirimlerinin gideceği adres **Ayarlar › Tanımlamalar ›
+Yeni sipariş, teklif, iade ve havale bildirimlerinin gideceği adres **Ayarlar › Satış ve Ödeme ›
 Satış Ayarları › Bildirimler › Bildirim e-postası**'dır. Bkz.
 [Satış ayarları › Bildirimler](/satis/satis-ayarlari#bildirimler).
 :::

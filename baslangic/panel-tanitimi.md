@@ -84,10 +84,10 @@ Menü gruplar halindedir. Her kullanıcı yalnız **görevinin izin verdiği** �
 - Kurulu eklentiler menüye kendi öğelerini ekler. [Vitrin eklentisi](/vitrin/) kuruluysa
   **Bayiler** menüsünün adı **Müşteriler** olur (bayiler ve vitrin müşterileri birlikte) ve
   **İçerik** grubu (Ana Sayfa, Menüler, Görünüm, Slider, Sayfalar) eklenir.
-- **Genel Ayarlar**, **Kullanıcılar**, **Tanımlamalar**, **Ödemeler**, **Kampanyalar** ve
+- **Genel Ayarlar**, **Kullanıcılar**, **Tanımlamalar**, **Satış ve Ödeme**, **Kargo Yönetimi**, **Ödemeler**, **Kampanyalar** ve
   **Raporlar** tıklanınca bir bölüm sayfası açar. Bölümün alt ekranları sayfanın içindeki
   menüdedir. Bu yardımda yollar bu iç menüyle birlikte yazılır, ör. **Ayarlar › Tanımlamalar ›
-  Vergi Oranları**.
+  Para Birimleri**.
 - Kenar çubuğu daraltıldığında yalnız simgeler kalır. Alt menüler simgenin üzerine gelince açılır
   menü olarak görünür.
 

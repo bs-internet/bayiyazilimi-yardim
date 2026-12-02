@@ -54,7 +54,7 @@ Bu sayfadan ayrıldığınızda anahtar bir daha gösterilmez. Kaybederseniz esk
 anahtar oluşturun. Anahtarı şifreniz gibi saklayın; kimseyle paylaşmayın.
 :::
 
-Anahtar en çok **1 yıl** geçerlidir. Süresi dolunca yeni anahtar oluşturursunuz. Ekranın üstünde
+Anahtar en çok **1 yıl** geçerlidir. Süresi dolunca yeni anahtar oluşturursunuz. Aynı anda en çok **10** etkin anahtarınız olabilir; fazlası için kullanmadığınızı silin. Ekranın üstünde
 asistana vereceğiniz **MCP adresi** yazar (ör. `https://bayi.ornek.com/api/mcp`).
 
 ## Asistanı bağlamak {#baglamak}

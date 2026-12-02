@@ -59,8 +59,8 @@ Kart seçeneği ödeme ekranında yalnız şu koşullarda görünür:
 - Müşterinin bayi ya da bayi grubu ayarlarında **İzinli ödeme yöntemleri** işaretliyse, kart bu
   yöntemler arasında. Bayide hiçbiri işaretli değilse grubun ayarı geçerlidir. Orada da hiçbiri
   işaretli değilse tüm yöntemler sunulur.
-- **Ayarlar › Tanımlamalar › Cari Ayarları › Ödeme yöntemleri** bölümünde kart için en düşük sipariş
-  tutarı girildiyse, sipariş tutarı (KDV dahil, ana para biriminde) bu tutara ulaşıyor.
+- **Ayarlar › Satış ve Ödeme › Satış Ayarları › Ödeme yöntemleri için en düşük tutar** bölümünde
+  kart için tutar girildiyse, sipariş tutarı (KDV dahil, ana para biriminde) bu tutara ulaşıyor.
 
 Bu kurallar yalnız siparişte geçerlidir. [kartla cari ödemeyi](#cari-odeme) etkilemez.
 
@@ -91,7 +91,7 @@ ya da günlüğe yazılmaz. Sayfa vitrinde etkin temanın görünümünde açıl
 
 ### Kart ekranı önizlemesi {#onizleme}
 
-Sanal pos bağlanmadan önce bu akışı görmek için **Tanımlamalar › Satış Ayarları › Kartla ödeme ›
+Sanal pos bağlanmadan önce bu akışı görmek için **Satış ve Ödeme › Satış Ayarları › Kartla ödeme ›
 Kart ekranı önizlemesi** açılır. Ödeme ekranında **Kredi / Banka Kartı** seçeneği çıkar ve kart
 ekranı açılır, ama **ödeme alınmaz**: sayfanın üstünde "bu ekran önizlemedir" uyarısı durur,
 **Ödeme Yap**'a basınca müşteri "Kartla ödeme henüz devreye alınmadı" uyarısını görür. Ödeme
@@ -165,6 +165,12 @@ yazılmaz.
 Bayi, sipariş vermeden carisindeki borcu kartla ödeyebilir. **Kartla öde** düğmesi yalnız en az bir
 kart eklentisi açık ve ayarları girilmişse, **bayi panelinde** görünür.
 
+::: tip Belirli bir siparişi kartla ödetmek
+Havaleyle ya da vadeli verilmiş bir siparişin kartla ödenmesini istiyorsanız sipariş ekranından
+bayiye [ödeme bağlantısı](/satis/siparis-detayi#odeme-baglantisi) gönderin. Bayi kendi sipariş
+detayındaki **Kartla öde** düğmesiyle de ödeyebilir; ödeme o siparişe bağlanır.
+:::
+
 ### Nasıl yapılır? (bayi)
 
 1. Bayi panelinde **Cari Hesabım** ekranını açın.
@@ -189,7 +195,7 @@ kart eklentisi açık ve ayarları girilmişse, **bayi panelinde** görünür.
   kalır.
 
 ::: info
-Kartla cari ödemede bayinin **İzinli ödeme yöntemleri** ve Cari Ayarları'ndaki en düşük tutar
+Kartla cari ödemede bayinin **İzinli ödeme yöntemleri** ve Satış Ayarları'ndaki en düşük tutar
 kuralları uygulanmaz. Bunlar yalnız siparişte geçerlidir.
 :::
 
@@ -365,5 +371,5 @@ mesajı görünür.
 
 - Eklentinin ayar ekranında **… ile kartla ödemeyi aç** açık mı ve tüm mağaza / API bilgileri girilmiş mi?
 - Müşterinin bayi ya da bayi grubunda **İzinli ödeme yöntemleri** kartı dışarıda bırakıyor mu?
-- **Cari Ayarları**'nda kart için girilen en düşük tutarın altında bir sipariş mi?
+- **Satış Ayarları**'nda kart için girilen en düşük tutarın altında bir sipariş mi?
 - Eklenti [Eklentiler](/yonetim/moduller) ekranında kapatılmış olabilir.

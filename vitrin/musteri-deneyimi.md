@@ -276,7 +276,7 @@ misafir e-postadaki bağlantıyla (giriş gerekmez) teklifi açar ve:
 | **Talebi geri çek** | Henüz fiyatlanmamış talebi iptal eder |
 
 Teklif geçerlilik süresi dolarsa onaylanamaz. Müşteriye yeni talep oluşturması ya da sizinle
-iletişime geçmesi söylenir. Süre **Ayarlar › Tanımlamalar › Satış Ayarları › Teklif geçerlilik
+iletişime geçmesi söylenir. Süre **Ayarlar › Satış ve Ödeme › Satış Ayarları › Teklif geçerlilik
 süresi** ile belirlenir. Panel tarafı için bkz. [Teklifler](/satis/teklifler).
 
 ## İletişim sayfası {#iletisim}
@@ -304,6 +304,6 @@ ilgili sayfayı, misafirde giriş gerektirmeyen sipariş / teklif sayfasını a�
 | Şifre sıfırlama | Şifremi unuttum ile |
 
 E-postalarda logonuz ve firma adınız kullanılır. Yeni sipariş ve teklif bildirimleri ise size,
-**Ayarlar › Tanımlamalar › Satış Ayarları › Bildirimler › Bildirim e-postası** adresine gider;
+**Ayarlar › Satış ve Ödeme › Satış Ayarları › Bildirimler › Bildirim e-postası** adresine gider;
 iletişim formu mesajları **Ayarlar › Genel Ayarlar › Kurumsal Bilgiler**'deki **E-posta**
 adresine gelir.

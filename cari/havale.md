@@ -5,7 +5,7 @@ ekranında seçtiği **Havale / EFT** yöntemi ve bayinin dekontla yaptığı **
 
 ## Banka Hesapları {#banka-hesaplari}
 
-**Ayarlar › Tanımlamalar › Banka Hesapları**: havale / EFT ile ödemede müşteriye gösterilen
+**Ayarlar › Satış ve Ödeme › Banka Hesapları**: havale / EFT ile ödemede müşteriye gösterilen
 hesaplar. Başlıkta hesap sayısı ve kaçının aktif olduğu yazar.
 
 ### Havale / EFT ile ödeme anahtarı
@@ -69,8 +69,8 @@ Aktif hesap yoksa havale seçeneği hiçbir yerde çıkmaz ve bayi havale bildir
 4. Siparişin ödeme durumu **Ödendi**, sipariş durumu **Hazırlanıyor** olur. Stok düşülür ve cariye
    siparişin borcu ile ödemenin alacağı birlikte yazılır (bakiye değişmez, sipariş kapanmış olur).
 
-Cari Ayarları'nda havale için **en düşük tutar** girildiyse bu tutarın altındaki siparişte havale
-seçeneği çıkmaz (bkz. [Cari Ayarları](/cari/#cari-ayarlari)). Bayinin izinli ödeme yöntemlerinde
+Satış Ayarları'nda havale için **en düşük tutar** girildiyse bu tutarın altındaki siparişte havale
+seçeneği çıkmaz (bkz. [En düşük tutar](/satis/satis-ayarlari#en-dusuk-tutar)). Bayinin izinli ödeme yöntemlerinde
 havale işaretli değilse de çıkmaz.
 
 ## Bayinin havale bildirimi {#bayi-bildirimi}

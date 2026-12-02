@@ -58,6 +58,9 @@ claude mcp add --transport http bayiyazilimi https://bayi.ornek.com/api/mcp \
 | `list_orders`, `get_order`, `list_carriers` | `orders:read` | Siparişler; kargo firmaları (durumu kargoya verirken `carrier` kodu) |
 | `create_order`, `update_order_status` | `orders:write` | Sipariş açma (bayi fiyatıyla), durum değiştirme |
 | `record_invoice` | `orders:write` | Siparişi "faturalandı" işaretleyip fatura numarasını yazma (sistem fatura kesmez; boş numara işareti kaldırır) |
+| `update_order_lines` | `orders:write` | Siparişin ürünlerini düzenleme (panelde sipariş düzenleme yetkisi de gerekir) |
+| `send_order_payment_link` | `orders:write` | Bayiye kartla ödeme bağlantısı e-postalama (ödeme bağlantısı yetkisi de gerekir) |
+| `collect_order_payment` | `ledger:write` | Siparişe bağlı tahsilat yazma (tahsilat yetkisi de gerekir; `idempotency_key` zorunlu) |
 | `list_accounts`, `get_account`, `list_account_transactions`, `list_dealer_groups` | `accounts:read` | Cari hesaplar, bakiye ve kredi, hareketler; bayi grupları ve iskontoları |
 | `create_account`, `update_account` | `accounts:write` | Cari hesap (bayi / müşteri) açma, yalnız verilen alanları güncelleme. Bayinin giriş kullanıcısı bu araçla açılmaz, panelden davet edilir |
 | `record_account_transaction` | `ledger:write` | Tahsilat ya da dekont |

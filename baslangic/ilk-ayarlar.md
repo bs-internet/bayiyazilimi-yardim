@@ -59,10 +59,13 @@ Ana para birimi **ilk sipariş ya da ilk cari hareketten sonra değiştirilemez*
 
 - **Banka Hesapları**: havale / EFT ile ödeme alacaksanız hesaplarınızı ekleyin. Bkz.
   [Havale ve ödeme bildirimi](/cari/havale).
-- **Cari Ayarları**: ödeme yöntemine göre en düşük sipariş tutarı, vade uyarı süresi, çek /
-  senet. Bkz. [Cari hesap](/cari/).
-- **Kargo Firmaları** ve **Kargo Ayarları**: kurulumla gelen firmalar ve fiyatlar örnektir.
-  Bkz. [Kargo](/satis/kargo).
+- **Cari Ayarları**: vade uyarı süresi, vade ve ödeme bağlantısı hatırlatmaları, çek / senet.
+  Bkz. [Cari hesap](/cari/).
+- **Satış Ayarları**: ödeme yöntemlerinin en düşük tutarı (isteğe bağlı). Bkz.
+  [Satış ayarları](/satis/satis-ayarlari#en-dusuk-tutar).
+- **Ayarlar › Kargo Yönetimi**: kargoyu kim öder (Alıcı Öder / Ücretsiz Kargo / Teslimatta
+  Kargoya), ücretsiz kargo eşiği, kargo firmaları. Kurulumla gelen firmalar ve fiyatlar
+  örnektir. Bkz. [Kargo](/satis/kargo).
 
 ## 6. Depo ve stok
 

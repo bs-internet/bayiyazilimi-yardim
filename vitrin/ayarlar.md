@@ -11,7 +11,7 @@ anlatır.
 | WhatsApp, çalışma saatleri, iletişim sayfası, harita, sosyal medya | **Ayarlar › Genel Ayarlar › İletişim Bilgileri** |
 | Üyelik formunda onaylatılan sözleşmeler | **Ayarlar › Tanımlamalar › Sözleşmeler** |
 | ETBİS kare kodu | **Ayarlar › Genel Ayarlar › Kurumsal Bilgiler** |
-| KDV dahil / hariç fiyat gösterimi | **Ayarlar › Tanımlamalar › Satış Ayarları** |
+| KDV dahil / hariç fiyat gösterimi | **Ayarlar › Satış ve Ödeme › Satış Ayarları** |
 | Para birimleri | **Ayarlar › Tanımlamalar › Para Birimleri** |
 | Stokta olmayan ürünlerin listelenmesi | **Stok › Stok Ayarları** |
 | Ürünün vitrinde mi yalnız bayilere mi görüneceği | Ürün formu › **Kimler görsün?** |
@@ -125,7 +125,7 @@ Kare kod yüklenince vitrin alt bilgisinde **İletişim** sütununda görünür.
 
 ## Fiyat gösterimi {#fiyat-gosterimi}
 
-**Ayarlar › Tanımlamalar › Satış Ayarları › Fiyat gösterimi**:
+**Ayarlar › Satış ve Ödeme › Satış Ayarları › Fiyat gösterimi**:
 
 | Alan | Seçenekler | Varsayılan |
 |---|---|---|

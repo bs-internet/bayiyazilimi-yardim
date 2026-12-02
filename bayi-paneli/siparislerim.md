@@ -23,6 +23,12 @@ Başlıkta sipariş numarası, durum, kalem sayısı ve toplam tutar yazar.
 
 ### Düğmeler
 
+- **Kartla öde**: siparişin ödenmemiş tutarı varsa ve mağaza kartla ödeme alıyorsa görünür
+  (siparişi havaleyle ya da vadeli vermiş olsanız da). Ödeme sağlayıcısını seçip **Ödemeye geç**
+  deyin; kart bilgisini bankanın güvenli (3D Secure) sayfasında girersiniz, kart bilgileriniz
+  mağazada saklanmaz. Ödeme alınınca sipariş ödendi olur ve carinize işlenir. Mağaza size
+  e-postayla **ödeme bağlantısı** gönderdiyse bağlantı bu sayfayı açar ve ödeme penceresi
+  kendiliğinden gelir.
 - **Tekrar sipariş ver**: bkz. [Tekrar sipariş](#tekrar-siparis).
 - **İade talebi oluştur**: yalnız iade süresi içindeki kargolanmış / tamamlanmış siparişlerde
   görünür. Bkz. [İadelerim](/bayi-paneli/iadelerim).

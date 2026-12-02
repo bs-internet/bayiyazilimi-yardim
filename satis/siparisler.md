@@ -124,7 +124,7 @@ Satışı geri almak için durumu **İptal Edildi** yapın.
 | **Cari hesaba (vadeli)** | Yalnız vadeli çalışan bayilere | Hazırlanıyor ya da Onay Bekliyor |
 | **Kartla ödeme** | PayTR ya da iyzico eklentisi kuruluysa | Ödeme Bekleniyor (ödeme sayfasına yönlenir) |
 
-Yöntemlerin en düşük tutarları **Cari Ayarları**'ndan belirlenir. Ayrıntılar:
+Yöntemlerin en düşük tutarları **Satış Ayarları**'ndan belirlenir (bkz. [En düşük tutar](/satis/satis-ayarlari#en-dusuk-tutar)). Ayrıntılar:
 [Havale](/cari/havale), [Vadeli çalışma](/cari/vadeli-calisma), [Kartla ödeme](/cari/kartla-odeme).
 
 ## Stok
@@ -156,7 +156,7 @@ Depo tarafı için bkz. [Stok işlemleri](/stok/stok-islemleri) ve
   eklenir.
 - Ödeme başarısız olduğunda e-posta gönderilmez. Ödemesi tamamlanmayan kart siparişi için size
   hiç **Yeni sipariş** e-postası gitmez.
-- Bildirim adresi **Ayarlar › Tanımlamalar › Satış Ayarları › Bildirimler**'deki **Bildirim
+- Bildirim adresi **Ayarlar › Satış ve Ödeme › Satış Ayarları › Bildirimler**'deki **Bildirim
   e-postası**'dır. Boşsa size e-posta gitmez.
 
 ## Müşteri tarafı

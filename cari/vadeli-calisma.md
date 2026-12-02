@@ -71,8 +71,8 @@ Onay bekleyen vadeli siparişler, onaylanana kadar bayinin **riskine** eklenir.
 
 - Vadeli bayi isterse kartla ya da havaleyle **peşin** de ödeyebilir. Bu sipariş limit
   kontrolüne girmez.
-- **İzinli ödeme yöntemleri** işaretliyse bayiye yalnız o yöntemler sunulur. Cari Ayarları'ndaki
-  yönteme göre en düşük sipariş tutarı da ayrıca uygulanır (bkz. [Cari Ayarları](/cari/#cari-ayarlari)).
+- **İzinli ödeme yöntemleri** işaretliyse bayiye yalnız o yöntemler sunulur. Satış Ayarları'ndaki
+  yönteme göre en düşük sipariş tutarı da ayrıca uygulanır (bkz. [En düşük tutar](/satis/satis-ayarlari#en-dusuk-tutar)).
 - "Vadesi geçmiş borç" yalnız **sipariş borçlarına** bakar. Dekont ve açılış bakiyesi bu kontrole
   girmez.
 
@@ -140,7 +140,7 @@ Sistem, vadesi yaklaşan ve geçen borçlar için her sabah **09:00**'da e-posta
 ([cron](/baslangic/kurulum#cron) gerekir). Muhasebe başka bir sistemde yürüyorsa oradan da
 hatırlatma gidebileceği için karışıklık olmasın diye **hepsi varsayılan kapalıdır**.
 
-**Ayarlar › Tanımlamalar › Cari Ayarları › Vade hatırlatma e-postaları** tablosunda her satır
+**Ayarlar › Satış ve Ödeme › Cari Ayarları › Vade hatırlatma e-postaları** tablosunda her satır
 bayi ve yönetici için ayrı açılır:
 
 | Hatırlatma | Bayi | Yönetici |
